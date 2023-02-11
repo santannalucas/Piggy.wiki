@@ -28,7 +28,10 @@ Once you have set up your default currency and bank account, you can start creat
 
 Examples of Multi-Level Categories
 
-- Expense  
+
+ 
+
+
 
 Categories ate 
 
