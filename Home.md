@@ -2,6 +2,19 @@
 
 Open Piggy is a personal finance application that helps you keep track of your income and expenses across multiple bank accounts with different currencies. The goal of the app is to make budgeting simple and provide you with tools to improve your financial situation.
 
+Upon creating a new account, the system will automatically generate your first bank account and set the default currency. You will need to update these details to reflect your own information.
+
+## Setting the Default Bank Account and Currency
+
+1. Log in to Piggy using your email and password.
+2. On the navigation bar, select Configuration (represented by a Cog Icon) and click on Currencies.
+3. The default bank account will be displayed on the list. Click on the pencil icon in the Actions column next to the default currency to edit it.
+4. Your default currency will be used to calculate exchange rates compared to other currencies. It is important to note that the exchange rate for the default currency must be set to 1. Update the Name and Code fields to match your desired default currency (e.g. Australian Dollar / AUD or US Dollar / USD).
+5. Save your changes by clicking on the floppy icon in the Actions column.
+6. You should receive a message confirming that the currency was successfully updated.
+7. To update the default Bank Account, go back to the navigation bar and select Configuration (Cog Icon) and click on Bank Accounts.
+8.The default bank account will be displayed on the list. Click on the pencil icon in the Actions column next to the default bank account to edit it.
+9.Update the details of the account to match the one you use most.
 
 
 ### Transactions
