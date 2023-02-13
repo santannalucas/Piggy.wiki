@@ -67,11 +67,9 @@ On the example above, the main category is divided into three different subcateg
  
 ![categories](https://user-images.githubusercontent.com/28902275/218240587-4dd69b6b-c977-425e-b9e1-fcb6ea59b22c.jpg)
 
-### Categories
+## Sub-Categories
 
-### Sub-Categories
-
-### Accounts
+## Accounts
 
 Accounts are Payables and Receivables entities. They can be any company or person you receive or pay via transactions. In order to create Accounts, we recommend first to setup categories and sub-categories.  
 
