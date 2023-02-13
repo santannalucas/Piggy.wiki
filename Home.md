@@ -10,28 +10,38 @@ Upon creating a new account, the system will automatically generate your first b
 
 ![image](https://user-images.githubusercontent.com/28902275/218354016-5a7f7d6b-f6f0-450b-a635-72a990fb2c02.png)
 
-2. **Dashboard** is the landing page. Here you will see your current month income and expenses, a calendar with the days of upcoming payments/receivables bills and a detailed list of those bills. On the bottom you have your current month expenses divided by sub-categories, and you yearly overview:
+2. **Dashboard** is the landing page. Here you will see your current and expected month income and expenses, a calendar with the days of upcoming payments/receivables bills and a detailed list of those bills. On the bottom you have your current month expenses divided by sub-categories, and you yearly overview, more about the **Dashboard** on its section of this wiki:
 
 ![image](https://user-images.githubusercontent.com/28902275/218355647-f50858fb-e72a-4504-9a7c-ae059ecde831.png)
 
 * You can also pay/receive bills from the pay button on the list.
 
-2. On the navigation bar, select **Configuration** (represented by a Cog Icon) and click on **Currencies**:
+2. On the navigation bar, select **Configuration** ( 
+![cog](https://user-images.githubusercontent.com/28902275/218357644-494c5941-7581-453c-ae03-464398f1b399.jpg)
+ ) and click on **Currencies**:
 
 ![curr](https://user-images.githubusercontent.com/28902275/218353281-05e7f050-78e5-4996-9a5a-8b6d6581d1c1.jpg)
 
-3. The default **Currency** will be displayed on the list. Click on the pencil icon in the **Actions** column next to the default currency to edit it.
+3. The default **Currency** will be displayed on the list. Click on the pencil icon (
+![image](https://user-images.githubusercontent.com/28902275/218357115-6cb9af29-b83c-4ecb-ae8c-7bb24bfe2fc1.png)
+) in the **Actions** column next to the default currency to edit it.
 
 ![curr](https://user-images.githubusercontent.com/28902275/218356054-60c15976-2cfe-42a7-8806-bc7d23976e30.png)
 
 
-4. Your default currency will be used to calculate exchange rates compared to other currencies. It is important to note that the exchange rate for the default currency must be set to 1. Update the Name and Code fields to match your desired default currency (e.g. Australian Dollar / AUD or US Dollar / USD).
+4. Your **default currency** will be used to **calculate** exchange rates compared to **other currencies**. It is important to note that the exchange rate for the default currency **must be set to 1**. Update the **Name** and **Code** fields to match your desired default currency (e.g. Australian Dollar / AUD or US Dollar / USD).
 
-5. Save your changes by clicking on the floppy icon in the Actions column.
+![image](https://user-images.githubusercontent.com/28902275/218356675-9c407411-b21c-41c1-9df8-c130bdc6322d.png)
 
-6. You should receive a message confirming that the currency was successfully updated.
+5. **Save** your changes by clicking on the floppy icon in the **Actions** column: ![image](https://user-images.githubusercontent.com/28902275/218357007-eb914d9c-24e2-4e46-8de2-59963bffb08c.png)
 
-7. To update the default Bank Account, go back to the navigation bar and select Configuration (Cog Icon) and click on Bank Accounts.
+6. You should receive a **message** confirming that the currency was successfully updated.
+
+![image](https://user-images.githubusercontent.com/28902275/218356865-7cc53a02-5560-410f-a616-4d76ab7bcd1e.png)
+
+7. To update the default **Bank Account**, go back to the navigation bar and select **Configuration** ( 
+![cog](https://user-images.githubusercontent.com/28902275/218357596-a8ce7342-7ed6-45ae-a9f9-8bd484ab9b9f.jpg)
+ ) and click on Bank Accounts.
 
 8.The default bank account will be displayed on the list. Click on the pencil icon in the Actions column next to the default bank account to edit it.
 
