@@ -16,7 +16,7 @@ Upon creating a new account, the system will automatically generate your first b
 
 * You can also pay/receive bills from the pay button on the list.
 
-2. On the navigation bar, select Configuration (represented by a Cog Icon) and click on Currencies:
+2. On the navigation bar, select **Configuration** (represented by a Cog Icon) and click on **Currencies**:
 
 ![curr](https://user-images.githubusercontent.com/28902275/218353281-05e7f050-78e5-4996-9a5a-8b6d6581d1c1.jpg)
 
