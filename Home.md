@@ -10,6 +10,12 @@ Upon creating a new account, the system will automatically generate your first b
 
 ![image](https://user-images.githubusercontent.com/28902275/218354016-5a7f7d6b-f6f0-450b-a635-72a990fb2c02.png)
 
+2. **Dashboard** is the landing page. Here you will see your current month income and expenses, a calendar with the days of upcoming payments/receivables bills and a detailed list of those bills. On the bottom you have your current month expenses divided by sub-categories, and you yearly overview:
+
+![image](https://user-images.githubusercontent.com/28902275/218355647-f50858fb-e72a-4504-9a7c-ae059ecde831.png)
+
+* You can also pay/receive bills from the pay button on the list.
+
 2. On the navigation bar, select Configuration (represented by a Cog Icon) and click on Currencies:
 
 ![curr](https://user-images.githubusercontent.com/28902275/218353281-05e7f050-78e5-4996-9a5a-8b6d6581d1c1.jpg)
