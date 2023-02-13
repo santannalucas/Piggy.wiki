@@ -1,6 +1,6 @@
 # Welcome to the Piggy Wiki!
 
-Open Piggy is a personal finance application that helps you keep track of your income and expenses across multiple bank accounts with different currencies. The goal of the app is to make budgeting simple and provide you with tools to improve your financial situation.
+Open Piggy is a personal finance application that helps you keep track of your income and expenses across multiple bank accounts with different currencies. The goal of the app is to make budgeting simple and provide you with tools to improve your personal finances management.
 
 Upon creating a new account, the system will automatically generate your first bank account and set the default currency. You will need to update these details to reflect your own information.
 
