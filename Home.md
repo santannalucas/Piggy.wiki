@@ -20,7 +20,10 @@ Upon creating a new account, the system will automatically generate your first b
 
 ![curr](https://user-images.githubusercontent.com/28902275/218353281-05e7f050-78e5-4996-9a5a-8b6d6581d1c1.jpg)
 
-3. The default bank account will be displayed on the list. Click on the pencil icon in the Actions column next to the default currency to edit it.
+3. The default **Currency** will be displayed on the list. Click on the pencil icon in the **Actions** column next to the default currency to edit it.
+
+![curr](https://user-images.githubusercontent.com/28902275/218356054-60c15976-2cfe-42a7-8806-bc7d23976e30.png)
+
 
 4. Your default currency will be used to calculate exchange rates compared to other currencies. It is important to note that the exchange rate for the default currency must be set to 1. Update the Name and Code fields to match your desired default currency (e.g. Australian Dollar / AUD or US Dollar / USD).
 
