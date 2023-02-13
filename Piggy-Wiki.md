@@ -16,29 +16,33 @@ Upon creating a new account, the system will automatically generate your first b
 
 * You can also pay/receive bills from the pay button on the list.
 
-2. On the navigation bar, select **Configuration** ( 
+### Currency
+
+1. To edit you **Default Currency**,  select **Configuration** ( 
 ![cog](https://user-images.githubusercontent.com/28902275/218357644-494c5941-7581-453c-ae03-464398f1b399.jpg)
- ) and click on **Currencies**:
+ ) on the navigation bar and click on **Currencies**:
 
 ![curr](https://user-images.githubusercontent.com/28902275/218353281-05e7f050-78e5-4996-9a5a-8b6d6581d1c1.jpg)
 
-3. The default **Currency** will be displayed on the list. Click on the pencil icon (
+2. The default **Currency** will be displayed on the list. Click on the pencil icon (
 ![image](https://user-images.githubusercontent.com/28902275/218357115-6cb9af29-b83c-4ecb-ae8c-7bb24bfe2fc1.png)
 ) in the **Actions** column next to the default currency to edit it.
 
 ![curr](https://user-images.githubusercontent.com/28902275/218356054-60c15976-2cfe-42a7-8806-bc7d23976e30.png)
 
-4. Your **default currency** will be used to **calculate** exchange rates compared to **other currencies**. It is important to note that the exchange rate for the default currency **must be set to 1**. Update the **Name** and **Code** fields to match your desired default currency (e.g. Australian Dollar / AUD or US Dollar / USD).
+3. Your **default currency** will be used to **calculate** exchange rates compared to **other currencies**. It is important to note that the exchange rate for the default currency **must be set to 1**. Update the **Name** and **Code** fields to match your desired default currency (e.g. Australian Dollar / AUD or US Dollar / USD).
 
 ![image](https://user-images.githubusercontent.com/28902275/218356675-9c407411-b21c-41c1-9df8-c130bdc6322d.png)
 
-5. **Save** your changes by clicking on the floppy icon in the **Actions** column: ![image](https://user-images.githubusercontent.com/28902275/218357007-eb914d9c-24e2-4e46-8de2-59963bffb08c.png)
+4. **Save** your changes by clicking on the floppy icon in the **Actions** column: ![image](https://user-images.githubusercontent.com/28902275/218357007-eb914d9c-24e2-4e46-8de2-59963bffb08c.png)
 
-6. You should receive a **message** confirming that the currency was successfully updated.
+5. You should receive a **message** confirming that the currency was successfully updated.
 
 ![image](https://user-images.githubusercontent.com/28902275/218356865-7cc53a02-5560-410f-a616-4d76ab7bcd1e.png)
 
-7. To update the default **Bank Account**, go back to the navigation bar and select **Configuration** ( 
+### Bank Account
+
+1. To update the default **Bank Account**, go back to the navigation bar and select **Configuration** ( 
 ![cog](https://user-images.githubusercontent.com/28902275/218357596-a8ce7342-7ed6-45ae-a9f9-8bd484ab9b9f.jpg)
  ) and click on **Bank Accounts**.
 
@@ -67,10 +71,13 @@ Categories and subcategories are ways to split your income and expenses into cos
 
 On the example above, the main category is divided into three different subcategories. 
 
-###Example of Simplified Categories:
+### Example of Simplified Categories:
  
 ![categories](https://user-images.githubusercontent.com/28902275/218240587-4dd69b6b-c977-425e-b9e1-fcb6ea59b22c.jpg)
 
+### Categories
+
+### Sub-Categories
 
 ### Accounts
 
