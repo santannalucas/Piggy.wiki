@@ -28,7 +28,6 @@ Upon creating a new account, the system will automatically generate your first b
 
 ![curr](https://user-images.githubusercontent.com/28902275/218356054-60c15976-2cfe-42a7-8806-bc7d23976e30.png)
 
-
 4. Your **default currency** will be used to **calculate** exchange rates compared to **other currencies**. It is important to note that the exchange rate for the default currency **must be set to 1**. Update the **Name** and **Code** fields to match your desired default currency (e.g. Australian Dollar / AUD or US Dollar / USD).
 
 ![image](https://user-images.githubusercontent.com/28902275/218356675-9c407411-b21c-41c1-9df8-c130bdc6322d.png)
@@ -41,7 +40,9 @@ Upon creating a new account, the system will automatically generate your first b
 
 7. To update the default **Bank Account**, go back to the navigation bar and select **Configuration** ( 
 ![cog](https://user-images.githubusercontent.com/28902275/218357596-a8ce7342-7ed6-45ae-a9f9-8bd484ab9b9f.jpg)
- ) and click on Bank Accounts.
+ ) and click on **Bank Accounts**.
+
+![bc](https://user-images.githubusercontent.com/28902275/218359194-7e248c85-0d15-4b01-bd46-a3d9130eda22.jpg)
 
 8.The default bank account will be displayed on the list. Click on the pencil icon in the Actions column next to the default bank account to edit it.
 
